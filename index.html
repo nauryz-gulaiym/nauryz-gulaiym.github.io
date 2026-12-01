@@ -3,22 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="31 қаңтар 2027, 18:00 · Elite Ballroom, Атырау">
+<meta name="theme-color" content="#fff5f7">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marioaman07.github.io/toi/">
+<meta property="og:title" content="Наурыз бен Гүлайымның үйлену тойы">
+<meta property="og:description" content="31 қаңтар 2027, 18:00 · Elite Ballroom, Атырау">
+<meta property="og:image" content="https://marioaman07.github.io/toi/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="kk_KZ">
+<meta name="twitter:card" content="summary_large_image">
 <title>Наурыз &amp; Гүлайым</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700&family=Onest:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a young Kazakh wedding, light, happy, full of love
    IDEA looking up from inside a new yurt: the golden shanyrak of a new family, hearts drifting down
    PICTURE golden shanyrak with radiating uyk poles filling the hero, slowly turning; a tap spins it
    COLOUR blush-white ground, plum ink, shanyrak gold, rose accent
-   TYPE Montserrat display + Manrope text
+   TYPE Montserrat display + Onest text
    LAYOUT laptop: shanyrak centre, names beneath, ticket of date/time/place; then two-column bands (invite|countdown, RSVP, place|shashu). Phone: one stack */
 :root{color-scheme:light;--bg:#fff5f7;--ink:#3a1530;--mut:#86596f;--gold:#f1bf3a;--gold-d:#a8770a;--rose:#d6336c;--rose-l:#ffe3ec;--line:rgba(214,51,108,.24);--card:#ffffff}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Onest,system-ui,sans-serif;overflow-x:clip}
 .g{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 #snow,#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
 #snow{z-index:1}
@@ -26,24 +37,28 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:calc(env(safe-area-inset-top,0px) + 22px);padding-bottom:36px}
 #sky{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 .hero>*:not(svg){position:relative;z-index:2}
+.hero>.lang{position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);right:max(5vw,16px,env(safe-area-inset-right,0px));z-index:3;display:flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{min-width:54px;min-height:38px;border:0;border-radius:999px;background:none;font:700 14px Onest,system-ui,sans-serif;color:var(--mut);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--rose);color:#fff}
+.lang button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .kicker{margin:0;font-size:15px;color:var(--mut);display:flex;align-items:center;gap:12px;background:var(--bg);padding:4px 14px;border-radius:999px}
 .kicker svg{width:44px;height:16px}
 .slot{flex:1 1 auto;width:100%;min-height:clamp(230px,40svh,620px);background:none;border:0;padding:0;cursor:pointer;border-radius:50%;-webkit-tap-highlight-color:transparent}
 .slot:focus-visible{outline:2px dashed var(--rose);outline-offset:-20px}
 .hint{margin:0 0 6px;font-size:13px;color:var(--mut)}
-.names{margin:0;font:700 clamp(42px,8vw,96px)/1.04 Montserrat,Manrope,system-ui,sans-serif;letter-spacing:-.02em;display:flex;flex-wrap:wrap;justify-content:center;column-gap:.28em}
+.names{margin:0;font:700 clamp(42px,8vw,96px)/1.04 Montserrat,Onest,system-ui,sans-serif;letter-spacing:-.02em;display:flex;flex-wrap:wrap;justify-content:center;column-gap:.28em}
 .amp{color:var(--rose);font-weight:300}
 .ticket{display:grid;grid-template-columns:auto auto minmax(0,auto);margin:22px 0 0;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.9);text-align:left}
 .ticket div{padding:12px clamp(12px,2.4vw,26px)}
 .ticket div+div{border-left:1px solid var(--line)}
 .ticket dt{font-size:13px;color:var(--mut)}
-.ticket dd{margin:2px 0 0;font:500 clamp(14px,1.8vw,19px)/1.3 Montserrat,Manrope,system-ui,sans-serif}
+.ticket dd{margin:2px 0 0;font:500 clamp(14px,1.8vw,19px)/1.3 Montserrat,Onest,system-ui,sans-serif}
 .nw{white-space:nowrap}
 main,footer{position:relative;z-index:2}
 .band{padding-block:clamp(36px,6vw,80px)}
 .tight{padding-top:0}
 .two{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:stretch}
-h2{font:500 clamp(24px,3vw,34px)/1.14 Montserrat,Manrope,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 14px}
+h2{font:500 clamp(24px,3vw,34px)/1.14 Montserrat,Onest,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 14px}
 .lead{align-self:center}
 .lead p{font-size:clamp(17px,1.6vw,20px);margin:0 0 12px}
 .soft{color:var(--mut)}
@@ -52,18 +67,18 @@ h2{font:500 clamp(24px,3vw,34px)/1.14 Montserrat,Manrope,system-ui,sans-serif;le
 .count{justify-content:center}
 .cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .cd div{background:var(--rose-l);border-radius:16px;padding:16px 2px 10px;text-align:center;overflow:hidden}
-.cd b{display:block;font:500 clamp(28px,4.6vw,52px)/1.05 Montserrat,Manrope,system-ui,sans-serif;color:var(--rose)}
+.cd b{display:block;font:500 clamp(28px,4.6vw,52px)/1.05 Montserrat,Onest,system-ui,sans-serif;color:var(--rose)}
 .cd span{font-size:13px;color:var(--mut)}
 .flip{animation:fl .5s cubic-bezier(.2,.8,.2,1)}
 @keyframes fl{from{transform:translateY(-45%);opacity:0}to{transform:none;opacity:1}}
-.big{font:700 clamp(26px,3.4vw,40px)/1.1 Montserrat,Manrope,system-ui,sans-serif;margin:0;color:var(--rose)}
+.big{font:700 clamp(26px,3.4vw,40px)/1.1 Montserrat,Onest,system-ui,sans-serif;margin:0;color:var(--rose)}
 .mut{color:var(--mut);margin:4px 0 0}
 .rows{list-style:none;padding:0;margin:20px 0 22px;border-top:1px solid var(--line)}
 .rows li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
 .rows span{color:var(--mut)}
 .rows b{font-weight:600;text-align:right}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--rose);color:#fff;font:700 16px Manrope,system-ui,sans-serif;text-decoration:none;border:1.5px solid var(--rose);cursor:pointer;transition:background .15s,transform .1s}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--rose);color:#fff;font:700 16px Onest,system-ui,sans-serif;text-decoration:none;border:1.5px solid var(--rose);cursor:pointer;transition:background .15s,transform .1s}
 .btn:hover{background:#c2255c}
 .btn:active{transform:scale(.96)}
 .btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
@@ -71,13 +86,13 @@ h2{font:500 clamp(24px,3vw,34px)/1.14 Montserrat,Manrope,system-ui,sans-serif;le
 .btn.ghost{background:transparent;color:var(--rose)}
 .btn.ghost:hover{background:var(--rose-l)}
 .shashu p{margin:0 0 20px}
-.shashu .btn,.rsvp .btn{font:600 17px Montserrat,Manrope,system-ui,sans-serif;min-height:56px;width:100%}
+.shashu .btn,.rsvp .btn{font:600 17px Montserrat,Onest,system-ui,sans-serif;min-height:56px;width:100%}
 .shashu .btn{max-width:340px;background:var(--gold);border-color:var(--gold);color:#3a2400}
 .shashu .btn:hover{background:#ffd666}
-.wish{margin:20px 0 0!important;font:500 clamp(19px,2.2vw,24px)/1.3 Montserrat,Manrope,system-ui,sans-serif;color:var(--rose);min-height:2.6em}
+.wish{margin:20px 0 0!important;font:500 clamp(19px,2.2vw,24px)/1.3 Montserrat,Onest,system-ui,sans-serif;color:var(--rose);min-height:2.6em}
 .wish.on{animation:fl .5s cubic-bezier(.2,.8,.2,1)}
 .rsvp label.f{font-weight:600;font-size:15px;margin-bottom:6px}
-.rsvp input[type=text]{font:16px Manrope,system-ui,sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;width:100%}
+.rsvp input[type=text]{font:16px Onest,system-ui,sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;width:100%}
 .rsvp input[type=text]:focus{outline:none;border-color:var(--rose)}
 fieldset{border:0;margin:18px 0 0;padding:0}
 legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
@@ -89,20 +104,20 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
 .opt:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
 .guests{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:10px 0 0;font-weight:600;font-size:15px}
 .step{display:flex;align-items:center;gap:6px}
-.step button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:#fff;color:var(--rose);font:600 22px/1 Manrope,system-ui,sans-serif;cursor:pointer}
+.step button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:#fff;color:var(--rose);font:600 22px/1 Onest,system-ui,sans-serif;cursor:pointer}
 .step button:hover{border-color:var(--rose)}
-.step output{min-width:2.2em;text-align:center;font:500 22px Montserrat,Manrope,system-ui,sans-serif}
+.step output{min-width:2.2em;text-align:center;font:500 22px Montserrat,Onest,system-ui,sans-serif}
 .rsvp .btn{margin-top:22px}
 .msg{margin:12px 0 0;min-height:1.6em;font-size:15px;color:var(--rose)}
 .thanks{text-align:center;justify-content:center;gap:10px}
 .thanks p{margin:0}
-.thanks .t{font:600 clamp(22px,2.6vw,28px)/1.25 Montserrat,Manrope,system-ui,sans-serif;color:var(--rose)}
-.linkbtn{background:none;border:0;color:var(--mut);text-decoration:underline;font:15px Manrope,system-ui,sans-serif;cursor:pointer;padding:10px;margin-top:6px}
+.thanks .t{font:600 clamp(22px,2.6vw,28px)/1.25 Montserrat,Onest,system-ui,sans-serif;color:var(--rose)}
+.linkbtn{background:none;border:0;color:var(--mut);text-decoration:underline;font:15px Onest,system-ui,sans-serif;cursor:pointer;padding:10px;margin-top:6px}
 .end{text-align:center;padding-bottom:calc(56px + env(safe-area-inset-bottom,0px))}
 .end .orn{margin:0 auto 14px}
-.bye{font:600 clamp(26px,4vw,42px)/1.12 Montserrat,Manrope,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 10px}
+.bye{font:600 clamp(26px,4vw,42px)/1.12 Montserrat,Onest,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 10px}
 @media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.ticket div{padding:10px 10px}.cd{gap:6px}.cd div{padding:12px 0 8px}}
+@media(max-width:600px){.hero{padding-top:calc(env(safe-area-inset-top,0px) + 72px)}.ticket div{padding:10px 10px}.cd{gap:6px}.cd div{padding:12px 0 8px}}
 @media(prefers-reduced-motion:reduce){.flip,.wish.on{animation:none}}
 </style>
 </head>
@@ -117,14 +132,15 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
 
 <header class="hero g" id="hero">
   <svg id="sky" aria-hidden="true"></svg>
-  <p class="kicker"><svg><use href="#horn"/></svg>Үйлену тойына шақыру<svg style="transform:scaleX(-1)"><use href="#horn"/></svg></p>
-  <button class="slot" id="slot" aria-label="Шаңырақты айналдыру"></button>
-  <p class="hint">Шаңыраққа басып көріңіз</p>
+  <div class="lang" role="group" aria-label="Тіл / Язык"><button type="button" data-l="kk" aria-pressed="true">ҚАЗ</button><button type="button" data-l="ru" aria-pressed="false">РУС</button></div>
+  <p class="kicker"><svg><use href="#horn"/></svg><span data-i="kicker">Үйлену тойына шақыру</span><svg style="transform:scaleX(-1)"><use href="#horn"/></svg></p>
+  <button class="slot" id="slot" data-ia="spin" aria-label="Шаңырақты айналдыру"></button>
+  <p class="hint" data-i="hint">Шаңыраққа басып көріңіз</p>
   <h1 class="names"><span>Наурыз</span><span class="amp">&amp;</span><span>Гүлайым</span></h1>
   <dl class="ticket">
-    <div><dt>Күні</dt><dd>31 қаңтар 2027</dd></div>
-    <div><dt>Уақыты</dt><dd class="nw">18:00</dd></div>
-    <div><dt>Орны</dt><dd>Elite Ballroom, Атырау</dd></div>
+    <div><dt data-i="dDate">Күні</dt><dd data-i="dateShort">31 қаңтар 2027</dd></div>
+    <div><dt data-i="dTime">Уақыты</dt><dd class="nw">18:00</dd></div>
+    <div><dt data-i="dPlace">Орны</dt><dd>Elite Ballroom, Атырау</dd></div>
   </dl>
 </header>
 
@@ -133,17 +149,17 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
     <div class="two">
       <div class="lead">
         <svg class="orn"><use href="#horn"/></svg>
-        <h2>Құрметті ағайын-туыс, құда-жекжат, дос-жаран!</h2>
-        <p>Сіздерді Наурыз бен Гүлайымның үйлену тойына арналған салтанатты ақ дастарханымыздың қадірлі қонағы болуға шақырамыз!</p>
-        <p class="soft">Қуанышымызды бірге бөлісіп, жастарға ақ батаңызды беріңіз.</p>
+        <h2 data-i="dear">Құрметті ағайын-туыс, құда-жекжат, дос-жаран!</h2>
+        <p data-i="inviteP">Сіздерді Наурыз бен Гүлайымның үйлену тойына арналған салтанатты ақ дастарханымыздың қадірлі қонағы болуға шақырамыз!</p>
+        <p class="soft" data-i="inviteSoft">Қуанышымызды бірге бөлісіп, жастарға ақ батаңызды беріңіз.</p>
       </div>
       <div class="card count">
-        <h2 id="cdh">Тойға дейін</h2>
+        <h2 id="cdh" data-i="until">Тойға дейін</h2>
         <div class="cd">
-          <div><b id="d">00</b><span>күн</span></div>
-          <div><b id="h">00</b><span>сағат</span></div>
-          <div><b id="m">00</b><span>минут</span></div>
-          <div><b id="s">00</b><span>секунд</span></div>
+          <div><b id="d">00</b><span data-i="uD">күн</span></div>
+          <div><b id="h">00</b><span data-i="uH">сағат</span></div>
+          <div><b id="m">00</b><span data-i="uM">минут</span></div>
+          <div><b id="s">00</b><span data-i="uS">секунд</span></div>
         </div>
       </div>
     </div>
@@ -153,25 +169,25 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
     <div class="two">
       <div class="lead">
         <svg class="orn"><use href="#horn"/></svg>
-        <h2>Тойға келесіз бе?</h2>
-        <p>Қонақтар санын алдын ала білу үшін жауабыңызды осында қалдырыңыз.</p>
-        <p class="soft">Бір отбасы бір рет жауап берсе жеткілікті.</p>
+        <h2 data-i="rsvpH">Тойға келесіз бе?</h2>
+        <p data-i="rsvpP">Қонақтар санын алдын ала білу үшін жауабыңызды осында қалдырыңыз.</p>
+        <p class="soft" data-i="rsvpSoft">Бір отбасы бір рет жауап берсе жеткілікті.</p>
       </div>
       <form class="card rsvp" id="rsvp" novalidate>
-        <label class="f" for="gname">Аты-жөніңіз</label>
-        <input type="text" id="gname" name="name" autocomplete="name" maxlength="80" placeholder="Аты-жөніңізді жазыңыз">
+        <label class="f" for="gname" data-i="fName">Аты-жөніңіз</label>
+        <input type="text" id="gname" name="name" autocomplete="name" maxlength="80" data-ip="fNamePh" placeholder="Аты-жөніңізді жазыңыз">
         <fieldset>
-          <legend>Тойға келесіз бе?</legend>
+          <legend data-i="fQ">Тойға келесіз бе?</legend>
           <div class="opts">
-            <label class="opt"><input type="radio" name="answer" id="a-yes" value="yes"><span>Иә, келемін!</span></label>
-            <label class="opt"><input type="radio" name="answer" id="a-no" value="no"><span>Өкінішке орай, келе алмаймын</span></label>
+            <label class="opt"><input type="radio" name="answer" id="a-yes" value="yes"><span data-i="yes">Иә, келемін!</span></label>
+            <label class="opt"><input type="radio" name="answer" id="a-no" value="no"><span data-i="no">Өкінішке орай, келе алмаймын</span></label>
           </div>
         </fieldset>
         <div class="guests" id="gbox" hidden>
-          <span>Неше адам боласыз?</span>
-          <div class="step"><button type="button" id="minus" aria-label="Азайту">−</button><output id="gcount">1</output><button type="button" id="plus" aria-label="Көбейту">+</button></div>
+          <span data-i="fGuests">Неше адам боласыз?</span>
+          <div class="step"><button type="button" id="minus" data-ia="less" aria-label="Азайту">−</button><output id="gcount">1</output><button type="button" id="plus" data-ia="more" aria-label="Көбейту">+</button></div>
         </div>
-        <button class="btn" type="submit" id="send">Жауап жіберу</button>
+        <button class="btn" type="submit" id="send" data-i="send">Жауап жіберу</button>
         <p class="msg" id="msg" role="status"></p>
       </form>
     </div>
@@ -180,22 +196,22 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
   <section class="band g tight">
     <div class="two">
       <div class="card place">
-        <h2>Той өтетін орын</h2>
+        <h2 data-i="placeH">Той өтетін орын</h2>
         <p class="big">Elite Ballroom</p>
-        <p class="mut">мейрамханасы, Атырау қаласы</p>
+        <p class="mut" data-i="placeSub">мейрамханасы, Атырау қаласы</p>
         <ul class="rows">
-          <li><span>Күні</span><b>2027 жылғы 31 қаңтар, жексенбі</b></li>
-          <li><span>Басталуы</span><b class="nw">18:00</b></li>
+          <li><span data-i="dDate">Күні</span><b data-i="dateLong">2027 жылғы 31 қаңтар, жексенбі</b></li>
+          <li><span data-i="start">Басталуы</span><b class="nw">18:00</b></li>
         </ul>
         <div class="btns">
-          <a class="btn" href="https://2gis.kz/atyrau/search/Elite%20Ballroom" target="_blank" rel="noopener">2GIS-те ашу</a>
-          <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Elite%20Ballroom%20Atyrau" target="_blank" rel="noopener">Google Maps-та ашу</a>
+          <a class="btn" href="https://go.2gis.com/enaYP" target="_blank" rel="noopener" data-i="open2gis">2GIS-те ашу</a>
+          <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Elite%20Ballroom%20Atyrau" target="_blank" rel="noopener" data-i="openGm">Google Maps-та ашу</a>
         </div>
       </div>
       <div class="card shashu">
-        <h2>Шашу шашыңыз!</h2>
-        <p>Қазақ салты бойынша жастардың басынан бақыт тілеп шашу шашады. Түймені басып көріңіз!</p>
-        <button class="btn" id="shashu">Шашу шашу</button>
+        <h2 data-i="shashuH">Шашу шашыңыз!</h2>
+        <p data-i="shashuP">Қазақ салты бойынша жастардың басынан бақыт тілеп шашу шашады. Түймені басып көріңіз!</p>
+        <button class="btn" id="shashu" data-i="shashuB">Шашу шашу</button>
         <p class="wish" id="wish" aria-live="polite">Ақ отау құтты болсын!</p>
       </div>
     </div>
@@ -204,7 +220,7 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
 
 <footer class="band g end">
   <svg class="orn"><use href="#horn"/></svg>
-  <p class="bye">Сіздерді асыға күтеміз!</p>
+  <p class="bye" data-i="bye">Сіздерді асыға күтеміз!</p>
   <p class="mut">Наурыз &amp; Гүлайым<br>31.01.2027</p>
 </footer>
 
@@ -389,11 +405,58 @@ addEventListener('pointermove', e => {
   spark(e.clientX, e.clientY, 1, 1, .7);
 });
 
-const WISH = ['Ақ отау құтты болсын!', 'Бақытты болыңдар!', 'Шаңырақтарың биік болсын!', 'Махаббаттарың мәңгі болсын!', 'Қоса ағарыңдар!', 'Отбасыларыңа береке-бірлік!', 'Бір-біріңе сүйеніш болыңдар!'];
+const T = {
+  kk: {
+    kicker:'Үйлену тойына шақыру', spin:'Шаңырақты айналдыру', hint:'Шаңыраққа басып көріңіз',
+    dDate:'Күні', dTime:'Уақыты', dPlace:'Орны', dateShort:'31 қаңтар 2027',
+    dear:'Құрметті ағайын-туыс, құда-жекжат, дос-жаран!',
+    inviteP:'Сіздерді Наурыз бен Гүлайымның үйлену тойына арналған салтанатты ақ дастарханымыздың қадірлі қонағы болуға шақырамыз!',
+    inviteSoft:'Қуанышымызды бірге бөлісіп, жастарға ақ батаңызды беріңіз.',
+    until:'Тойға дейін', started:'Той басталды!', uD:'күн', uH:'сағат', uM:'минут', uS:'секунд',
+    rsvpH:'Тойға келесіз бе?', rsvpP:'Қонақтар санын алдын ала білу үшін жауабыңызды осында қалдырыңыз.', rsvpSoft:'Бір отбасы бір рет жауап берсе жеткілікті.',
+    fName:'Аты-жөніңіз', fNamePh:'Аты-жөніңізді жазыңыз', fQ:'Тойға келесіз бе?', yes:'Иә, келемін!', no:'Өкінішке орай, келе алмаймын',
+    fGuests:'Неше адам боласыз?', less:'Азайту', more:'Көбейту', send:'Жауап жіберу', sending:'Жіберілуде…',
+    eName:'Аты-жөніңізді жазыңыз', eChoice:'Келесіз бе, жоқ па, таңдаңыз', eOff:'Жауап қабылдау әлі қосылмаған.', eNet:'Жіберілмеді. Интернетті тексеріп, қайталап көріңіз.',
+    tYes:n => `Рақмет, ${n}! Сізді тойда асыға күтеміз!`, tNo:n => `Рақмет, ${n}! Жауабыңыз жіберілді.`,
+    sYes:g => `Сіз ${g} адам боласыз.`, sNo:'Келе алмайтыныңызға өкінеміз.', change:'Жауапты өзгерту',
+    placeH:'Той өтетін орын', placeSub:'мейрамханасы, Атырау қаласы', start:'Басталуы', dateLong:'2027 жылғы 31 қаңтар, жексенбі',
+    open2gis:'2GIS-те ашу', openGm:'Google Maps-та ашу',
+    shashuH:'Шашу шашыңыз!', shashuP:'Қазақ салты бойынша жастардың басынан бақыт тілеп шашу шашады. Түймені басып көріңіз!', shashuB:'Шашу шашу',
+    bye:'Сіздерді асыға күтеміз!',
+    wishes:['Ақ отау құтты болсын!', 'Бақытты болыңдар!', 'Шаңырақтарың биік болсын!', 'Махаббаттарың мәңгі болсын!', 'Қоса ағарыңдар!', 'Отбасыларыңа береке-бірлік!', 'Бір-біріңе сүйеніш болыңдар!']
+  },
+  ru: {
+    kicker:'Приглашение на свадьбу', spin:'Покрутить шанырак', hint:'Нажмите на шанырак',
+    dDate:'Дата', dTime:'Время', dPlace:'Место', dateShort:'31 января 2027',
+    dear:'Дорогие родные, сваты и друзья!',
+    inviteP:'Приглашаем вас стать почётными гостями на свадебном торжестве Наурыза и Гүлайым!',
+    inviteSoft:'Разделите с нами эту радость и благословите молодых.',
+    until:'До свадьбы', started:'Свадьба началась!', uD:'дней', uH:'часов', uM:'минут', uS:'секунд',
+    rsvpH:'Придёте на свадьбу?', rsvpP:'Чтобы заранее знать число гостей, оставьте, пожалуйста, ответ здесь.', rsvpSoft:'Достаточно одного ответа от семьи.',
+    fName:'Имя и фамилия', fNamePh:'Напишите имя и фамилию', fQ:'Придёте на свадьбу?', yes:'Да, приду!', no:'К сожалению, не смогу',
+    fGuests:'Сколько вас будет?', less:'Меньше', more:'Больше', send:'Отправить ответ', sending:'Отправляем…',
+    eName:'Напишите имя и фамилию', eChoice:'Выберите, придёте или нет', eOff:'Приём ответов ещё не подключён.', eNet:'Не отправилось. Проверьте интернет и попробуйте ещё раз.',
+    tYes:n => `Спасибо, ${n}! Ждём вас на свадьбе!`, tNo:n => `Спасибо, ${n}! Ваш ответ отправлен.`,
+    sYes:g => `Вас будет: ${g} чел.`, sNo:'Жаль, что вы не сможете прийти.', change:'Изменить ответ',
+    placeH:'Место проведения', placeSub:'ресторан, город Атырау', start:'Начало', dateLong:'31 января 2027, воскресенье',
+    open2gis:'Открыть в 2GIS', openGm:'Открыть в Google Maps',
+    shashuH:'Осыпьте молодых шашу!', shashuP:'По казахской традиции молодых осыпают шашу: сладостями и монетами на счастье. Нажмите на кнопку!', shashuB:'Шашу!',
+    bye:'Ждём вас с нетерпением!',
+    wishes:['Счастья молодым!', 'Пусть ваш шанырак будет высоким!', 'Любви и согласия!', 'Состариться вместе!', 'Благополучия вашей семье!', 'Будьте опорой друг другу!', 'Пусть новый дом будет счастливым!']
+  }
+};
+let lang = 'kk', shown = null, cdDone = false;
+{
+  const q = new URLSearchParams(location.search).get('lang'), h = location.hash.slice(1);
+  let st = null; try { st = localStorage.getItem('toi-lang'); } catch (_) {}
+  lang = [q, h, st].find(x => x === 'kk' || x === 'ru') || 'kk';
+}
+
 const wish = $('wish');
 $('shashu').addEventListener('click', e => {
   if (!reduce) { rain(); const b = e.currentTarget.getBoundingClientRect(); spark(b.left + b.width/2, b.top + b.height/2, 40, 6, 1, true); }
-  let w; do { w = WISH[Math.floor(Math.random()*WISH.length)]; } while (w === wish.textContent);
+  const W = T[lang].wishes;
+  let w; do { w = W[Math.floor(Math.random()*W.length)]; } while (w === wish.textContent);
   wish.textContent = w;
   wish.classList.remove('on'); void wish.offsetWidth; wish.classList.add('on');
 });
@@ -419,26 +482,28 @@ function bindForm(){
   $('plus').onclick = () => { guests = Math.min(10, guests+1); gc.textContent = guests; };
 }
 function showThanks(d){
+  shown = d;
+  const t = T[lang];
   form.classList.add('thanks');
   form.innerHTML = '';
-  const t = document.createElement('p'); t.className = 't';
-  t.textContent = d.answer === 'yes' ? `Рақмет, ${d.name}! Сізді тойда асыға күтеміз!` : `Рақмет, ${d.name}! Жауабыңыз жіберілді.`;
+  const a = document.createElement('p'); a.className = 't';
+  a.textContent = d.answer === 'yes' ? t.tYes(d.name) : t.tNo(d.name);
   const s = document.createElement('p'); s.className = 'soft';
-  s.textContent = d.answer === 'yes' ? `Сіз ${d.guests} адам боласыз.` : 'Келе алмайтыныңызға өкінеміз.';
-  const b = document.createElement('button'); b.type = 'button'; b.className = 'linkbtn'; b.textContent = 'Жауапты өзгерту';
-  b.onclick = () => { form.classList.remove('thanks'); form.innerHTML = formHTML; bindForm(); $('gname').value = d.name; };
-  form.append(t, s, b);
+  s.textContent = d.answer === 'yes' ? t.sYes(d.guests) : t.sNo;
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'linkbtn'; b.textContent = t.change;
+  b.onclick = () => { shown = null; form.classList.remove('thanks'); form.innerHTML = formHTML; bindForm(); applyLang(); $('gname').value = d.name; };
+  form.append(a, s, b);
 }
 form.addEventListener('submit', async e => {
   e.preventDefault();
-  const msg = $('msg'), btn = $('send');
+  const t = T[lang], msg = $('msg'), btn = $('send');
   const name = $('gname').value.trim();
   const ans = form.querySelector('input[name=answer]:checked');
-  if (!name) { msg.textContent = 'Аты-жөніңізді жазыңыз'; $('gname').focus(); return; }
-  if (!ans) { msg.textContent = 'Келесіз бе, жоқ па, таңдаңыз'; return; }
-  if (!SHEET_URL) { msg.textContent = 'Жауап қабылдау әлі қосылмаған.'; return; }
+  if (!name) { msg.textContent = t.eName; $('gname').focus(); return; }
+  if (!ans) { msg.textContent = t.eChoice; return; }
+  if (!SHEET_URL) { msg.textContent = t.eOff; return; }
   const d = {name, answer: ans.value, guests: ans.value === 'yes' ? guests : 0};
-  btn.disabled = true; btn.textContent = 'Жіберілуде…'; msg.textContent = '';
+  btn.disabled = true; btn.textContent = t.sending; msg.textContent = '';
   const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 15000);
   try {
     await fetch(SHEET_URL, {method:'POST', mode:'no-cors', signal:ctl.signal,
@@ -449,19 +514,38 @@ form.addEventListener('submit', async e => {
     showThanks(d);
   } catch (_) {
     clearTimeout(tm);
-    btn.disabled = false; btn.textContent = 'Жауап жіберу';
-    msg.textContent = 'Жіберілмеді. Интернетті тексеріп, қайталап көріңіз.';
+    btn.disabled = false; btn.textContent = t.send;
+    msg.textContent = t.eNet;
   }
 });
 bindForm();
 try { const saved = JSON.parse(localStorage.getItem(KEY) || 'null'); if (saved && saved.name) showThanks(saved); } catch (_) {}
 
+/* language switch */
+function applyLang(){
+  const t = T[lang];
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-i]').forEach(el => { const v = t[el.dataset.i]; if (typeof v === 'string') el.textContent = v; });
+  document.querySelectorAll('[data-ip]').forEach(el => { el.placeholder = t[el.dataset.ip]; });
+  document.querySelectorAll('[data-ia]').forEach(el => el.setAttribute('aria-label', t[el.dataset.ia]));
+  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === lang)));
+  if (T.kk.wishes.includes(wish.textContent) || T.ru.wishes.includes(wish.textContent)) wish.textContent = t.wishes[0];
+  const m = $('msg'); if (m) m.textContent = '';
+  if (shown) showThanks(shown);
+  if (cdDone) $('cdh').textContent = t.started;
+}
+document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => {
+  lang = b.dataset.l;
+  try { localStorage.setItem('toi-lang', lang); } catch (_) {}
+  applyLang();
+}));
+
 /* countdown to 31 Jan 2027, 18:00 Atyrau (UTC+5) */
-const T = Date.parse('2027-01-31T18:00:00+05:00');
+const TARGET = Date.parse('2027-01-31T18:00:00+05:00');
 const cells = ['d','h','m','s'].map($);
 const prev = [];
 function tick(){
-  const ms = Math.max(0, T - Date.now());
+  const ms = Math.max(0, TARGET - Date.now());
   const v = [Math.floor(ms/864e5), Math.floor(ms/36e5)%24, Math.floor(ms/6e4)%60, Math.floor(ms/1e3)%60];
   v.forEach((n, i) => {
     const s = String(n).padStart(2, '0');
@@ -470,9 +554,10 @@ function tick(){
     if (prev[i] !== undefined && !reduce) { cells[i].classList.remove('flip'); void cells[i].offsetWidth; cells[i].classList.add('flip'); }
     prev[i] = s;
   });
-  if (ms === 0) $('cdh').textContent = 'Той басталды!';
+  if (ms === 0 && !cdDone) { cdDone = true; $('cdh').textContent = T[lang].started; }
 }
 tick(); setInterval(tick, 1000);
+applyLang();
 }
 </script>
 </body>
