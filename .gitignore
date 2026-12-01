@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+._*
+
+# Windows (если кто-то откроет на винде)
+Thumbs.db
+
+# Настройки редакторов
+.vscode/
+.idea/
+
+# На всякий случай
+*.log
+node_modules/
+.env
