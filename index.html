@@ -402,6 +402,15 @@ $('shashu').addEventListener('click', e => {
 const form = $('rsvp'), formHTML = form.innerHTML;
 const KEY = 'toi-rsvp-naurz-gulaiym';
 let guests = 1;
+function guestId(){
+  let id = '';
+  try { id = localStorage.getItem('toi-guest-id') || ''; } catch (_) {}
+  if (!id) {
+    id = (self.crypto && crypto.randomUUID) ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2);
+    try { localStorage.setItem('toi-guest-id', id); } catch (_) {}
+  }
+  return id;
+}
 function bindForm(){
   guests = 1;
   const gbox = $('gbox'), gc = $('gcount'), msg = $('msg');
@@ -433,7 +442,7 @@ form.addEventListener('submit', async e => {
   const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 15000);
   try {
     await fetch(SHEET_URL, {method:'POST', mode:'no-cors', signal:ctl.signal,
-      body:new URLSearchParams({name:d.name, answer:d.answer === 'yes' ? 'Придёт' : 'Не придёт', guests:String(d.guests)})});
+      body:new URLSearchParams({id:guestId(), name:d.name, answer:d.answer === 'yes' ? 'Придёт' : 'Не придёт', guests:String(d.guests)})});
     clearTimeout(tm);
     try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (_) {}
     if (!reduce && d.answer === 'yes') { const b = form.getBoundingClientRect(); spark(b.left + b.width/2, b.top + b.height/2, 70, 7, 1, true); }
