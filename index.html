@@ -132,9 +132,22 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
 .eq i:nth-child(2){animation-delay:-.33s}
 .eq i:nth-child(3){animation-delay:-.66s}
 @keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.cover{position:fixed;inset:0;z-index:15;background:radial-gradient(circle at 50% 40%,#ffe0ea 0,var(--bg) 62%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 64px) max(5vw,16px) calc(env(safe-area-inset-bottom,0px) + 40px);transition:opacity .8s ease,visibility .8s}
+.cover.gone{opacity:0;visibility:hidden}
+.cover>.lang{position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);right:max(5vw,16px,env(safe-area-inset-right,0px));display:flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px}
+.cover-k{margin:0;color:var(--mut);font-size:15px}
+.cover-img{width:clamp(170px,46vw,260px);height:auto;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cover-names{margin:8px 0 0;font:700 clamp(36px,7vw,72px)/1.06 Montserrat,Onest,system-ui,sans-serif;letter-spacing:-.02em}
+.cover-date{margin:0;font:500 20px Montserrat,Onest,system-ui,sans-serif;color:var(--mut)}
+.cover-btn{margin-top:18px;min-height:58px;padding:0 34px;font:600 18px Montserrat,Onest,system-ui,sans-serif;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+html.covered{overflow:hidden}
+html.covered #snow{z-index:16}
+html.covered .music{display:none}
 @media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.hero{padding-top:calc(env(safe-area-inset-top,0px) + 72px)}.ticket div{padding:10px 10px}.cd{gap:6px}.cd div{padding:12px 0 8px}}
-@media(prefers-reduced-motion:reduce){.flip,.wish.on{animation:none}.eq i{animation:none;transform:scaleY(.7)}}
+@media(prefers-reduced-motion:reduce){.flip,.wish.on{animation:none}.eq i{animation:none;transform:scaleY(.7)}.cover-img,.cover-btn{animation:none}.cover{transition:none}}
 </style>
 </head>
 <body>
@@ -145,6 +158,15 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
 
 <canvas id="snow" aria-hidden="true"></canvas>
 <canvas id="fx" aria-hidden="true"></canvas>
+
+<section class="cover" id="cover">
+  <div class="lang" role="group" aria-label="Тіл / Язык"><button type="button" data-l="kk" aria-pressed="true">ҚАЗ</button><button type="button" data-l="ru" aria-pressed="false">РУС</button></div>
+  <p class="cover-k" data-i="kicker">Үйлену тойына шақыру</p>
+  <img class="cover-img" src="favicon.png" alt="" width="240" height="240">
+  <p class="cover-names">Наурызғали <span class="amp">&amp;</span> Гүлайым</p>
+  <p class="cover-date">31.01.2027</p>
+  <button class="btn cover-btn" id="openInv" type="button" data-i="openInv">Шақыруды ашу</button>
+</section>
 
 <header class="hero g" id="hero">
   <svg id="sky" aria-hidden="true"></svg>
@@ -441,7 +463,7 @@ const T = {
     placeH:'Той өтетін орын', placeSub:'мейрамханасы, Атырау қаласы', start:'Басталуы', dateLong:'2027 жылғы 31 қаңтар, жексенбі',
     open2gis:'2GIS-те ашу',
     shashuH:'Шашу шашыңыз!', shashuP:'Қазақ салты бойынша жастардың басынан бақыт тілеп шашу шашады. Түймені басып көріңіз!', shashuB:'Шашу шашу',
-    bye:'Сіздерді асыға күтеміз!', ask:'Сұрақтар бойынша', musicOn:'Музыканы қосу', musicOff:'Музыканы өшіру',
+    bye:'Сіздерді асыға күтеміз!', ask:'Сұрақтар бойынша', musicOn:'Музыканы қосу', openInv:'Шақыруды ашу', musicOff:'Музыканы өшіру',
     wishes:['Ақ отау құтты болсын!', 'Бақытты болыңдар!', 'Шаңырақтарың биік болсын!', 'Махаббаттарың мәңгі болсын!', 'Қоса ағарыңдар!', 'Отбасыларыңа береке-бірлік!', 'Бір-біріңе сүйеніш болыңдар!']
   },
   ru: {
@@ -460,7 +482,7 @@ const T = {
     placeH:'Место проведения', placeSub:'ресторан, город Атырау', start:'Начало', dateLong:'31 января 2027, воскресенье',
     open2gis:'Открыть в 2GIS',
     shashuH:'Осыпьте молодых шашу!', shashuP:'По казахской традиции молодых осыпают шашу: сладостями и монетами на счастье. Нажмите на кнопку!', shashuB:'Шашу!',
-    bye:'Ждём вас с нетерпением!', ask:'По вопросам', musicOn:'Включить музыку', musicOff:'Выключить музыку',
+    bye:'Ждём вас с нетерпением!', ask:'По вопросам', musicOn:'Включить музыку', openInv:'Открыть приглашение', musicOff:'Выключить музыку',
     wishes:['Счастья молодым!', 'Пусть ваш шанырак будет высоким!', 'Любви и согласия!', 'Состариться вместе!', 'Благополучия вашей семье!', 'Будьте опорой друг другу!', 'Пусть новый дом будет счастливым!']
   }
 };
@@ -585,6 +607,17 @@ document.addEventListener('keydown', firstTap, true);
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) { if (!song.paused) { song.pause(); wantMusic = true; } }
   else if (wantMusic) song.play().catch(() => {});
+});
+
+/* cover: the guest's tap opens the invitation and starts the music */
+const cover = $('cover');
+document.documentElement.classList.add('covered');
+$('openInv').addEventListener('click', () => {
+  playMusic();
+  if (!reduce) { const b = $('openInv').getBoundingClientRect(); spark(b.left + b.width/2, b.top + b.height/2, 60, 7, 1, true); }
+  cover.classList.add('gone');
+  document.documentElement.classList.remove('covered');
+  setTimeout(() => { cover.hidden = true; }, reduce ? 0 : 850);
 });
 
 /* countdown to 31 Jan 2027, 18:00 Atyrau (UTC+5) */
