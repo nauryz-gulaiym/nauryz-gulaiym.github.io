@@ -119,11 +119,22 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
 .end .orn{margin:0 auto 14px}
 .bye{font:600 clamp(26px,4vw,42px)/1.12 Montserrat,Onest,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 10px}
 .contact{display:flex;flex-direction:column;align-items:center;gap:8px;margin:20px 0 24px}
-.contact span{color:var(--mut);font-size:15px}
+.contact>span{color:var(--mut);font-size:15px}
+.nums{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .contact .btn{white-space:nowrap;font-size:18px;min-height:52px;padding:0 26px}
+.music{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;width:56px;height:56px;border-radius:50%;border:0;background:var(--rose);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 3px 10px rgba(214,51,108,.3)}
+.music:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.music .note{width:26px;height:26px}
+.eq{display:none;gap:3px;align-items:flex-end;height:22px}
+.music.on .note{display:none}
+.music.on .eq{display:flex}
+.eq i{width:4px;height:100%;background:#fff;border-radius:2px;transform-origin:bottom;animation:eq 1s ease-in-out infinite}
+.eq i:nth-child(2){animation-delay:-.33s}
+.eq i:nth-child(3){animation-delay:-.66s}
+@keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
 @media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.hero{padding-top:calc(env(safe-area-inset-top,0px) + 72px)}.ticket div{padding:10px 10px}.cd{gap:6px}.cd div{padding:12px 0 8px}}
-@media(prefers-reduced-motion:reduce){.flip,.wish.on{animation:none}}
+@media(prefers-reduced-motion:reduce){.flip,.wish.on{animation:none}.eq i{animation:none;transform:scaleY(.7)}}
 </style>
 </head>
 <body>
@@ -225,9 +236,12 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
 <footer class="band g end">
   <svg class="orn"><use href="#horn"/></svg>
   <p class="bye" data-i="bye">Сіздерді асыға күтеміз!</p>
-  <p class="contact"><span data-i="ask">Сұрақтар бойынша</span><a class="btn ghost" href="tel:+77011543919">8 701 154 39 19</a></p>
+  <div class="contact"><span data-i="ask">Сұрақтар бойынша</span><div class="nums"><a class="btn ghost" href="tel:+77011543919">8 701 154 39 19</a><a class="btn ghost" href="tel:+77013630540">8 701 363 05 40</a></div></div>
   <p class="mut">Наурызғали &amp; Гүлайым<br>31.01.2027</p>
 </footer>
+
+<audio id="song" src="music.mp3" loop preload="none"></audio>
+<button class="music" id="music" type="button" aria-pressed="false" aria-label="Музыканы қосу"><svg class="note" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 18.5a2.5 2.5 0 1 1-2-2.45V5.5l11-2.5v12.5a2.5 2.5 0 1 1-2-2.45V7.1l-7 1.6v9.8z"/></svg><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>
 
 <script>
 {
@@ -427,7 +441,7 @@ const T = {
     placeH:'Той өтетін орын', placeSub:'мейрамханасы, Атырау қаласы', start:'Басталуы', dateLong:'2027 жылғы 31 қаңтар, жексенбі',
     open2gis:'2GIS-те ашу',
     shashuH:'Шашу шашыңыз!', shashuP:'Қазақ салты бойынша жастардың басынан бақыт тілеп шашу шашады. Түймені басып көріңіз!', shashuB:'Шашу шашу',
-    bye:'Сіздерді асыға күтеміз!', ask:'Сұрақтар бойынша',
+    bye:'Сіздерді асыға күтеміз!', ask:'Сұрақтар бойынша', musicOn:'Музыканы қосу', musicOff:'Музыканы өшіру',
     wishes:['Ақ отау құтты болсын!', 'Бақытты болыңдар!', 'Шаңырақтарың биік болсын!', 'Махаббаттарың мәңгі болсын!', 'Қоса ағарыңдар!', 'Отбасыларыңа береке-бірлік!', 'Бір-біріңе сүйеніш болыңдар!']
   },
   ru: {
@@ -446,7 +460,7 @@ const T = {
     placeH:'Место проведения', placeSub:'ресторан, город Атырау', start:'Начало', dateLong:'31 января 2027, воскресенье',
     open2gis:'Открыть в 2GIS',
     shashuH:'Осыпьте молодых шашу!', shashuP:'По казахской традиции молодых осыпают шашу: сладостями и монетами на счастье. Нажмите на кнопку!', shashuB:'Шашу!',
-    bye:'Ждём вас с нетерпением!', ask:'По вопросам',
+    bye:'Ждём вас с нетерпением!', ask:'По вопросам', musicOn:'Включить музыку', musicOff:'Выключить музыку',
     wishes:['Счастья молодым!', 'Пусть ваш шанырак будет высоким!', 'Любви и согласия!', 'Состариться вместе!', 'Благополучия вашей семье!', 'Будьте опорой друг другу!', 'Пусть новый дом будет счастливым!']
   }
 };
@@ -538,12 +552,40 @@ function applyLang(){
   const m = $('msg'); if (m) m.textContent = '';
   if (shown) showThanks(shown);
   if (cdDone) $('cdh').textContent = t.started;
+  setMusicUI(!song.paused);
 }
 document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => {
   lang = b.dataset.l;
   try { localStorage.setItem('toi-lang', lang); } catch (_) {}
   applyLang();
 }));
+
+/* music */
+const song = $('song'), mbtn = $('music');
+song.volume = .6;
+let wantMusic = false;
+function setMusicUI(on){
+  mbtn.classList.toggle('on', on);
+  mbtn.setAttribute('aria-pressed', String(on));
+  mbtn.setAttribute('aria-label', T[lang][on ? 'musicOff' : 'musicOn']);
+}
+function playMusic(){ wantMusic = true; const pr = song.play(); if (pr) pr.catch(() => setMusicUI(false)); }
+function stopMusic(){ wantMusic = false; song.pause(); }
+song.addEventListener('play', () => setMusicUI(true));
+song.addEventListener('pause', () => setMusicUI(false));
+mbtn.addEventListener('click', () => { song.paused ? playMusic() : stopMusic(); });
+function firstTap(e){
+  document.removeEventListener('click', firstTap, true);
+  document.removeEventListener('keydown', firstTap, true);
+  if (e.target.closest && e.target.closest('#music')) return;
+  playMusic();
+}
+document.addEventListener('click', firstTap, true);
+document.addEventListener('keydown', firstTap, true);
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { if (!song.paused) { song.pause(); wantMusic = true; } }
+  else if (wantMusic) song.play().catch(() => {});
+});
 
 /* countdown to 31 Jan 2027, 18:00 Atyrau (UTC+5) */
 const TARGET = Date.parse('2027-01-31T18:00:00+05:00');
